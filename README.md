@@ -2,7 +2,7 @@
 
 ## List of Current Servers: 
 
-### Server001 | John | 127.0.0.1
+### Server: John | 127.0.0.1
 
-### Server002 | Alex | 127.0.0.2 
+### Server: Alex | 127.0.0.2 
 
